@@ -17,7 +17,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:sibir-3000067@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260905T210000
 DTEND;TZID=Asia/Novosibirsk:20260905T234144
 SUMMARY:Ак Барс — Сибирь
@@ -55,7 +55,7 @@ LOCATION:Казань
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000091@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260907T210000
 DTEND;TZID=Asia/Novosibirsk:20260907T232550
 SUMMARY:Барыс — Сибирь
@@ -103,7 +103,7 @@ LOCATION:Астана
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000151@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260910T193000
 DTEND;TZID=Asia/Novosibirsk:20260910T215323
 SUMMARY:Сибирь — Амур
@@ -162,7 +162,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000195@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260913T173000
 DTEND;TZID=Asia/Novosibirsk:20260913T195920
 SUMMARY:Сибирь — Автомобилист
@@ -224,7 +224,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000231@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260916T193000
 DTEND;TZID=Asia/Novosibirsk:20260916T215129
 SUMMARY:Сибирь — Нефтехимик
@@ -287,7 +287,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000267@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260918T231000
 DTEND;TZID=Asia/Novosibirsk:20260919T014709
 SUMMARY:Динамо Мн — Сибирь
@@ -347,7 +347,7 @@ LOCATION:Минск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000307@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260920T210000
 DTEND;TZID=Asia/Novosibirsk:20260920T231632
 SUMMARY:ХК Сочи — Сибирь
@@ -406,7 +406,7 @@ LOCATION:ФТ Сириус
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000371@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260924T193000
 DTEND;TZID=Asia/Novosibirsk:20260924T221647
 SUMMARY:Сибирь — Ак Барс
@@ -469,7 +469,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000423@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260927T173000
 DTEND;TZID=Asia/Novosibirsk:20260927T195503
 SUMMARY:Сибирь — Локомотив
@@ -531,7 +531,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000475@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20260930T233000
 DTEND;TZID=Asia/Novosibirsk:20261001T015843
 SUMMARY:Локомотив — Сибирь
@@ -593,7 +593,7 @@ LOCATION:Ярославль
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000507@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261002T210000
 DTEND;TZID=Asia/Novosibirsk:20261002T232639
 SUMMARY:Салават Юлаев — Сибирь
@@ -659,7 +659,7 @@ LOCATION:Уфа
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000543@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261004T180000
 DTEND;TZID=Asia/Novosibirsk:20261004T202507
 SUMMARY:Нефтехимик — Сибирь
@@ -724,7 +724,7 @@ LOCATION:Нижнекамск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000587@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261007T193000
 DTEND;TZID=Asia/Novosibirsk:20261007T220649
 SUMMARY:Сибирь — Салават Юлаев
@@ -790,7 +790,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000635@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261010T180000
 DTEND;TZID=Asia/Novosibirsk:20261010T202903
 SUMMARY:Трактор — Сибирь
@@ -854,7 +854,7 @@ LOCATION:Челябинск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000663@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261012T213000
 DTEND;TZID=Asia/Novosibirsk:20261012T235844
 SUMMARY:Барыс — Сибирь
@@ -918,7 +918,7 @@ LOCATION:Астана
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000691@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261014T210000
 DTEND;TZID=Asia/Novosibirsk:20261014T232617
 SUMMARY:Салават Юлаев — Сибирь
@@ -984,7 +984,7 @@ LOCATION:Уфа
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000747@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261017T173000
 DTEND;TZID=Asia/Novosibirsk:20261017T200545
 SUMMARY:Сибирь — Барыс
@@ -1048,7 +1048,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000795@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261020T233000
 DTEND;TZID=Asia/Novosibirsk:20261021T021025
 SUMMARY:Динамо М — Сибирь
@@ -1111,7 +1111,7 @@ LOCATION:Москва
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000823@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261022T233000
 DTEND;TZID=Asia/Novosibirsk:20261023T015745
 SUMMARY:СКА — Сибирь
@@ -1127,13 +1127,13 @@ DESCRIPTION:────────────────────\n
   Спартак  1:3\n🔴 15.12.2026  Сибирь — СКА  2:3\n🔴 
  17.12.2026  Сибирь — Амур  0:2\n\n─────────
  ───────────\nФОРМА · СКА · регуляр
- ка\n────────────────────\n🟢 
- 🔴 🔴 🟢 🟢\n🟢 29.11.2026  СКА — Салават Юлаев
-   6:1\n🔴 03.12.2026  Металлург Мг — СКА  3:2\n🔴 05.1
- 2.2026  Автомобилист — СКА  4:3\n🟢 15.12.2026  Сиб
- ирь — СКА  2:3\n🟢 17.12.2026  Авангард — СКА  3:4 
- (ОТ)\n\n────────────────────\nВ
- СЕ МАТЧИ · 2026/2027\n──────────────
+ ка\n────────────────────\n🔴 
+ 🔴 🟢 🟢 🔴\n🔴 03.12.2026  Металлург Мг — СКА  
+ 3:2\n🔴 05.12.2026  Автомобилист — СКА  4:3\n🟢 15.12
+ .2026  Сибирь — СКА  2:3\n🟢 17.12.2026  Авангард —
+  СКА  3:4 (ОТ)\n🔴 20.12.2026  Северсталь — СКА  6:5
+  (ОТ)\n\n────────────────────\n
+ ВСЕ МАТЧИ · 2026/2027\n──────────────
  ──────\n🔴 22.10.2026  СКА — Сибирь  6:3\n🔴 15
  .12.2026  Сибирь — СКА  2:3\n\n──────────
  ──────────\nСТАТИСТИКА · СИБИРЬ · р
@@ -1173,7 +1173,7 @@ LOCATION:Санкт-Петербург
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000859@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261024T183000
 DTEND;TZID=Asia/Novosibirsk:20261024T204950
 SUMMARY:Металлург Мг — Сибирь
@@ -1238,7 +1238,7 @@ LOCATION:Магнитогорск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000895@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261026T210000
 DTEND;TZID=Asia/Novosibirsk:20261026T232544
 SUMMARY:Трактор — Сибирь
@@ -1303,7 +1303,7 @@ LOCATION:Челябинск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000935@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261029T193000
 DTEND;TZID=Asia/Novosibirsk:20261029T215842
 SUMMARY:Сибирь — Металлург Мг
@@ -1368,7 +1368,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3000975@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261101T173000
 DTEND;TZID=Asia/Novosibirsk:20261101T195447
 SUMMARY:Сибирь — Нефтехимик
@@ -1433,7 +1433,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001031@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261104T173000
 DTEND;TZID=Asia/Novosibirsk:20261104T195244
 SUMMARY:Сибирь — Ак Барс
@@ -1497,7 +1497,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001087@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261107T180000
 DTEND;TZID=Asia/Novosibirsk:20261107T204432
 SUMMARY:Авангард — Сибирь
@@ -1562,7 +1562,7 @@ LOCATION:Омск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001111@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261109T233000
 DTEND;TZID=Asia/Novosibirsk:20261110T015218
 SUMMARY:ЦСКА — Сибирь
@@ -1624,7 +1624,7 @@ LOCATION:Москва
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001211@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261115T173000
 DTEND;TZID=Asia/Novosibirsk:20261115T194606
 SUMMARY:Сибирь — Динамо М
@@ -1687,7 +1687,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001231@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261117T193000
 DTEND;TZID=Asia/Novosibirsk:20261117T214533
 SUMMARY:Сибирь — Трактор
@@ -1751,7 +1751,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001287@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261120T193000
 DTEND;TZID=Asia/Novosibirsk:20261120T214304
 SUMMARY:Сибирь — Автомобилист
@@ -1816,7 +1816,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001335@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261123T193000
 DTEND;TZID=Asia/Novosibirsk:20261123T215330
 SUMMARY:Сибирь — Северсталь
@@ -1833,53 +1833,53 @@ DESCRIPTION:────────────────────\n
  17.12.2026  Сибирь — Амур  0:2\n\n─────────
  ───────────\nФОРМА · СЕВЕРСТАЛЬ · 
  регулярка\n──────────────────
- ──\n🔴 🟢 🔴 🔴 🟢\n🔴 02.12.2026  ЦСКА — Север
- сталь  2:1\n🟢 04.12.2026  Локомотив — Северста
- ль  3:5\n🔴 06.12.2026  Салават Юлаев — Северста
- ль  3:2\n🔴 16.12.2026  Динамо Мн — Северсталь  3:
- 2\n🟢 18.12.2026  Лада — Северсталь  2:4\n\n────
- ────────────────\nВСЕ МАТЧИ · 202
- 6/2027\n────────────────────\n🔴
-  23.11.2026  Сибирь — Северсталь  2:4\n🟢 27.11.2026  
- Северсталь — Сибирь  0:2\n\n─────────
- ───────────\nСТАТИСТИКА · СИБИРЬ ·
-  регулярка\n─────────────────
- ───\nНАПАДАЮЩИЕ\nБомбардиры\n  1. Никулин
-  С.  ·  18 О  (8+10)\n  2. Яремчук А.  ·  13 О  (6+7)\n  3. 
- Косолапов А.  ·  12 О  (4+8)\nСнайперы\n  1. Нику
- лин С.  ·  8 Г\n  2. Яремчук А.  ·  6 Г\n  3. Тютнев
-  П.  ·  6 Г\nАссистенты\n  1. Никулин С.  ·  10 П\n
-   2. Косолапов А.  ·  8 П\n  3. Яремчук А.  ·  7 П\n
- ···············\nЗАЩИТНИКИ\nБомбардиры\n
-   1. Диц Д.  ·  18 О  (5+13)\n  2. Мищенко И.  ·  6 О  (1+
- 5)\n  3. Аланов Е.  ·  5 О  (1+4)\nСнайперы\n  1. Диц 
- Д.  ·  5 Г\n  2. Мищенко И.  ·  1 Г\n  3. Аланов Е.  
- ·  1 Г\nАссистенты\n  1. Диц Д.  ·  13 П\n  2. Мище
- нко И.  ·  5 П\n  3. Аланов Е.  ·  4 П\n·········
- ······\nКОМАНДА\n  Большинство   16.7%   (13/78)\n
-   Меньшинство   74%   (54/73)\n\n──────────
- ──────────\nСТАТИСТИКА · СЕВЕРСТАЛ
- Ь · регулярка\n────────────────
- ────\nНАПАДАЮЩИЕ\nБомбардиры\n  1. Аброс
- имов Р.  ·  16 О  (6+10)\n  2. Иванцов И.  ·  15 О  (8+7)
- \n  3. Ян Д.  ·  13 О  (9+4)\nСнайперы\n  1. Ян Д.  ·  9 
- Г\n  2. Иванцов И.  ·  8 Г\n  3. Абросимов Р.  ·  6 
- Г\nАссистенты\n  1. Абросимов Р.  ·  10 П\n  2. С
- коренов А.  ·  10 П\n  3. Калдис И.  ·  10 П\n····
- ···········\nЗАЩИТНИКИ\nБомбардиры\n  1. Г
- регуар Т.  ·  10 О  (5+5)\n  2. Грудинин В.  ·  9 О  (
- 1+8)\n  3. Давыдов Т.  ·  7 О  (1+6)\nСнайперы\n  1. Г
- регуар Т.  ·  5 Г\n  2. Грудинин В.  ·  1 Г\n  3. Да
- выдов Т.  ·  1 Г\nАссистенты\n  1. Грудинин В. 
-  ·  8 П\n  2. Давыдов Т.  ·  6 П\n  3. Грегуар Т.  · 
-  5 П\n···············\nКОМАНДА\n  Большинс
- тво   13.8%   (11/80)\n  Меньшинство   78.9%   (56/71)\n\n
+ ──\n🟢 🔴 🔴 🟢 🟢\n🟢 04.12.2026  Локомотив — 
+ Северсталь  3:5\n🔴 06.12.2026  Салават Юлаев — 
+ Северсталь  3:2\n🔴 16.12.2026  Динамо Мн — Севе
+ рсталь  3:2\n🟢 18.12.2026  Лада — Северсталь  2:4
+ \n🟢 20.12.2026  Северсталь — СКА  6:5 (ОТ)\n\n──
+ ──────────────────\nВСЕ МАТЧИ 
+ · 2026/2027\n────────────────────
+ \n🔴 23.11.2026  Сибирь — Северсталь  2:4\n🟢 27.11.
+ 2026  Северсталь — Сибирь  0:2\n\n───────
+ ─────────────\nСТАТИСТИКА · СИБИ
+ РЬ · регулярка\n───────────────
+ ─────\nНАПАДАЮЩИЕ\nБомбардиры\n  1. Нику
+ лин С.  ·  18 О  (8+10)\n  2. Яремчук А.  ·  13 О  (6+7)\n
+   3. Косолапов А.  ·  12 О  (4+8)\nСнайперы\n  1. Ни
+ кулин С.  ·  8 Г\n  2. Яремчук А.  ·  6 Г\n  3. Тютн
+ ев П.  ·  6 Г\nАссистенты\n  1. Никулин С.  ·  10 
+ П\n  2. Косолапов А.  ·  8 П\n  3. Яремчук А.  ·  7 
+ П\n···············\nЗАЩИТНИКИ\nБомбардир
+ ы\n  1. Диц Д.  ·  18 О  (5+13)\n  2. Мищенко И.  ·  6 О 
+  (1+5)\n  3. Аланов Е.  ·  5 О  (1+4)\nСнайперы\n  1. Д
+ иц Д.  ·  5 Г\n  2. Мищенко И.  ·  1 Г\n  3. Аланов 
+ Е.  ·  1 Г\nАссистенты\n  1. Диц Д.  ·  13 П\n  2. Ми
+ щенко И.  ·  5 П\n  3. Аланов Е.  ·  4 П\n·······
+ ········\nКОМАНДА\n  Большинство   16.7%   (13/7
+ 8)\n  Меньшинство   74%   (54/73)\n\n────────
+ ────────────\nСТАТИСТИКА · СЕВЕРС
+ ТАЛЬ · регулярка\n──────────────
+ ──────\nНАПАДАЮЩИЕ\nБомбардиры\n  1. Аб
+ росимов Р.  ·  16 О  (6+10)\n  2. Иванцов И.  ·  15 О 
+  (8+7)\n  3. Ян Д.  ·  13 О  (9+4)\nСнайперы\n  1. Ян Д.  
+ ·  9 Г\n  2. Иванцов И.  ·  8 Г\n  3. Абросимов Р.  
+ ·  6 Г\nАссистенты\n  1. Абросимов Р.  ·  10 П\n  
+ 2. Скоренов А.  ·  10 П\n  3. Калдис И.  ·  10 П\n··
+ ·············\nЗАЩИТНИКИ\nБомбардиры\n  1.
+  Грегуар Т.  ·  10 О  (5+5)\n  2. Грудинин В.  ·  9 О
+   (1+8)\n  3. Давыдов Т.  ·  7 О  (1+6)\nСнайперы\n  1. 
+ Грегуар Т.  ·  5 Г\n  2. Грудинин В.  ·  1 Г\n  3. Д
+ авыдов Т.  ·  1 Г\nАссистенты\n  1. Грудинин В
+ .  ·  8 П\n  2. Давыдов Т.  ·  6 П\n  3. Грегуар Т.  
+ ·  5 П\n···············\nКОМАНДА\n  Большин
+ ство   13.8%   (11/80)\n  Меньшинство   78.9%   (56/71)\n\n
  ────────────────────
 LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001363@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261125T230000
 DTEND;TZID=Asia/Novosibirsk:20261126T012802
 SUMMARY:Торпедо — Сибирь
@@ -1942,7 +1942,7 @@ LOCATION:Нижний Новгород
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001403@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261127T230000
 DTEND;TZID=Asia/Novosibirsk:20261128T011658
 SUMMARY:Северсталь — Сибирь
@@ -1959,53 +1959,54 @@ DESCRIPTION:────────────────────\n
  🔴 17.12.2026  Сибирь — Амур  0:2\n\n───────
  ─────────────\nФОРМА · СЕВЕРСТАЛ
  Ь · регулярка\n────────────────
- ────\n🔴 🟢 🔴 🔴 🟢\n🔴 02.12.2026  ЦСКА — Се
- версталь  2:1\n🟢 04.12.2026  Локомотив — Север
- сталь  3:5\n🔴 06.12.2026  Салават Юлаев — Север
- сталь  3:2\n🔴 16.12.2026  Динамо Мн — Северстал
- ь  3:2\n🟢 18.12.2026  Лада — Северсталь  2:4\n\n──
- ──────────────────\nВСЕ МАТЧИ 
- · 2026/2027\n────────────────────
- \n🔴 23.11.2026  Сибирь — Северсталь  2:4\n🟢 27.11.
- 2026  Северсталь — Сибирь  0:2\n\n───────
- ─────────────\nСТАТИСТИКА · СИБИ
- РЬ · регулярка\n───────────────
- ─────\nНАПАДАЮЩИЕ\nБомбардиры\n  1. Нику
- лин С.  ·  18 О  (8+10)\n  2. Яремчук А.  ·  13 О  (6+7)\n
-   3. Косолапов А.  ·  12 О  (4+8)\nСнайперы\n  1. Ни
- кулин С.  ·  8 Г\n  2. Яремчук А.  ·  6 Г\n  3. Тютн
- ев П.  ·  6 Г\nАссистенты\n  1. Никулин С.  ·  10 
- П\n  2. Косолапов А.  ·  8 П\n  3. Яремчук А.  ·  7 
- П\n···············\nЗАЩИТНИКИ\nБомбардир
- ы\n  1. Диц Д.  ·  19 О  (5+14)\n  2. Аланов Е.  ·  6 О  (
- 1+5)\n  3. Мищенко И.  ·  6 О  (1+5)\nСнайперы\n  1. Д
- иц Д.  ·  5 Г\n  2. Орлов М.  ·  2 Г\n  3. Аланов Е.  
- ·  1 Г\nАссистенты\n  1. Диц Д.  ·  14 П\n  2. Алан
- ов Е.  ·  5 П\n  3. Мищенко И.  ·  5 П\n·········
- ······\nКОМАНДА\n  Большинство   16.9%   (14/83)\n
-   Меньшинство   72.2%   (57/79)\n\n─────────
- ───────────\nСТАТИСТИКА · СЕВЕРСТ
- АЛЬ · регулярка\n──────────────
- ──────\nНАПАДАЮЩИЕ\nБомбардиры\n  1. Ив
- анцов И.  ·  17 О  (8+9)\n  2. Абросимов Р.  ·  17 О  
- (7+10)\n  3. Подшивалов И.  ·  14 О  (7+7)\nСнайперы\
- n  1. Ян Д.  ·  9 Г\n  2. Иванцов И.  ·  8 Г\n  3. Абро
- симов Р.  ·  7 Г\nАссистенты\n  1. Абросимов Р
- .  ·  10 П\n  2. Скоренов А.  ·  10 П\n  3. Калдис И. 
-  ·  10 П\n···············\nЗАЩИТНИКИ\nБомба
- рдиры\n  1. Грегуар Т.  ·  11 О  (5+6)\n  2. Грудини
- н В.  ·  9 О  (1+8)\n  3. Давыдов Т.  ·  7 О  (1+6)\nСна
- йперы\n  1. Грегуар Т.  ·  5 Г\n  2. Грудинин В.  
- ·  1 Г\n  3. Давыдов Т.  ·  1 Г\nАссистенты\n  1. Г
- рудинин В.  ·  8 П\n  2. Грегуар Т.  ·  6 П\n  3. Да
- выдов Т.  ·  6 П\n···············\nКОМАНДА\n
-   Большинство   14%   (12/86)\n  Меньшинство   77.3%
-    (58/75)\n\n────────────────────
+ ────\n🟢 🔴 🔴 🟢 🟢\n🟢 04.12.2026  Локомоти
+ в — Северсталь  3:5\n🔴 06.12.2026  Салават Юлае
+ в — Северсталь  3:2\n🔴 16.12.2026  Динамо Мн — 
+ Северсталь  3:2\n🟢 18.12.2026  Лада — Северста
+ ль  2:4\n🟢 20.12.2026  Северсталь — СКА  6:5 (ОТ)\n\
+ n────────────────────\nВСЕ МА
+ ТЧИ · 2026/2027\n─────────────────
+ ───\n🔴 23.11.2026  Сибирь — Северсталь  2:4\n
+ 🟢 27.11.2026  Северсталь — Сибирь  0:2\n\n───
+ ─────────────────\nСТАТИСТИКА 
+ · СИБИРЬ · регулярка\n───────────
+ ─────────\nНАПАДАЮЩИЕ\nБомбардиры\n 
+  1. Никулин С.  ·  18 О  (8+10)\n  2. Яремчук А.  ·  13
+  О  (6+7)\n  3. Косолапов А.  ·  12 О  (4+8)\nСнайпер
+ ы\n  1. Никулин С.  ·  8 Г\n  2. Яремчук А.  ·  6 Г\n
+   3. Тютнев П.  ·  6 Г\nАссистенты\n  1. Никулин
+  С.  ·  10 П\n  2. Косолапов А.  ·  8 П\n  3. Яремчу
+ к А.  ·  7 П\n···············\nЗАЩИТНИКИ\nБо
+ мбардиры\n  1. Диц Д.  ·  19 О  (5+14)\n  2. Аланов Е
+ .  ·  6 О  (1+5)\n  3. Мищенко И.  ·  6 О  (1+5)\nСнайпе
+ ры\n  1. Диц Д.  ·  5 Г\n  2. Орлов М.  ·  2 Г\n  3. Ал
+ анов Е.  ·  1 Г\nАссистенты\n  1. Диц Д.  ·  14 П\n
+   2. Аланов Е.  ·  5 П\n  3. Мищенко И.  ·  5 П\n···
+ ············\nКОМАНДА\n  Большинство   16.9%
+    (14/83)\n  Меньшинство   72.2%   (57/79)\n\n─────
+ ───────────────\nСТАТИСТИКА · С
+ ЕВЕРСТАЛЬ · регулярка\n──────────
+ ──────────\nНАПАДАЮЩИЕ\nБомбардиры
+ \n  1. Иванцов И.  ·  17 О  (8+9)\n  2. Абросимов Р.  
+ ·  17 О  (7+10)\n  3. Подшивалов И.  ·  14 О  (7+7)\nСна
+ йперы\n  1. Ян Д.  ·  9 Г\n  2. Иванцов И.  ·  8 Г\n  
+ 3. Абросимов Р.  ·  7 Г\nАссистенты\n  1. Аброс
+ имов Р.  ·  10 П\n  2. Скоренов А.  ·  10 П\n  3. Кал
+ дис И.  ·  10 П\n···············\nЗАЩИТНИКИ\
+ nБомбардиры\n  1. Грегуар Т.  ·  11 О  (5+6)\n  2. Г
+ рудинин В.  ·  9 О  (1+8)\n  3. Давыдов Т.  ·  7 О  (1
+ +6)\nСнайперы\n  1. Грегуар Т.  ·  5 Г\n  2. Груди
+ нин В.  ·  1 Г\n  3. Давыдов Т.  ·  1 Г\nАссистен
+ ты\n  1. Грудинин В.  ·  8 П\n  2. Грегуар Т.  ·  6 
+ П\n  3. Давыдов Т.  ·  6 П\n···············\nК
+ ОМАНДА\n  Большинство   14%   (12/86)\n  Меньшинс
+ тво   77.3%   (58/75)\n\n───────────────
+ ─────
 LOCATION:Череповец
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001443@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261130T193000
 DTEND;TZID=Asia/Novosibirsk:20261130T220455
 SUMMARY:Сибирь — Металлург Мг
@@ -2070,7 +2071,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001495@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261204T193000
 DTEND;TZID=Asia/Novosibirsk:20261204T220107
 SUMMARY:Сибирь — Спартак
@@ -2132,7 +2133,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001563@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261215T193000
 DTEND;TZID=Asia/Novosibirsk:20261215T214926
 SUMMARY:Сибирь — СКА
@@ -2148,53 +2149,53 @@ DESCRIPTION:────────────────────\n
  ртак  1:3\n🔴 15.12.2026  Сибирь — СКА  2:3\n🔴 17.12.2
  026  Сибирь — Амур  0:2\n\n───────────
  ─────────\nФОРМА · СКА · регулярка\n
- ────────────────────\n🟢 🔴 
- 🔴 🟢 🟢\n🟢 29.11.2026  СКА — Салават Юлаев  6:1
- \n🔴 03.12.2026  Металлург Мг — СКА  3:2\n🔴 05.12.202
- 6  Автомобилист — СКА  4:3\n🟢 15.12.2026  Сибирь
-  — СКА  2:3\n🟢 17.12.2026  Авангард — СКА  3:4 (ОТ)
- \n\n────────────────────\nВСЕ 
- МАТЧИ · 2026/2027\n────────────────
- ────\n🔴 22.10.2026  СКА — Сибирь  6:3\n🔴 15.12.20
- 26  Сибирь — СКА  2:3\n\n────────────
- ────────\nСТАТИСТИКА · СИБИРЬ · регу
- лярка\n────────────────────\n
- НАПАДАЮЩИЕ\nБомбардиры\n  1. Никулин С.  ·  2
- 2 О  (9+13)\n  2. Яремчук А.  ·  13 О  (6+7)\n  3. Неколе
- нко А.  ·  12 О  (5+7)\nСнайперы\n  1. Никулин С.  
- ·  9 Г\n  2. Тютнев П.  ·  7 Г\n  3. Яремчук А.  ·  6 
- Г\nАссистенты\n  1. Никулин С.  ·  13 П\n  2. Кор
- шков Е.  ·  8 П\n  3. Косолапов А.  ·  8 П\n·····
- ··········\nЗАЩИТНИКИ\nБомбардиры\n  1. Ди
- ц Д.  ·  22 О  (6+16)\n  2. Аланов Е.  ·  7 О  (1+6)\n  3. М
- ищенко И.  ·  6 О  (1+5)\nСнайперы\n  1. Диц Д.  ·  
- 6 Г\n  2. Орлов М.  ·  2 Г\n  3. Аланов Е.  ·  1 Г\nАс
- систенты\n  1. Диц Д.  ·  16 П\n  2. Аланов Е.  ·  6
-  П\n  3. Мищенко И.  ·  5 П\n···············\nК
- ОМАНДА\n  Большинство   16.9%   (15/89)\n  Меньшин
- ство   74.4%   (67/90)\n\n──────────────
- ──────\nСТАТИСТИКА · СКА · регулярка\n
- ────────────────────\nНАПАДА
- ЮЩИЕ\nБомбардиры\n  1. Голдобин Н.  ·  29 О  (6+2
- 3)\n  2. Глотов В.  ·  27 О  (11+16)\n  3. Короткий М.  
- ·  23 О  (9+14)\nСнайперы\n  1. Глотов В.  ·  11 Г\n  2
- . Атанасов В.  ·  10 Г\n  3. Аймурзин Д.  ·  10 Г\n
- Ассистенты\n  1. Голдобин Н.  ·  23 П\n  2. Глот
- ов В.  ·  16 П\n  3. Короткий М.  ·  14 П\n·······
- ········\nЗАЩИТНИКИ\nБомбардиры\n  1. Сави
- ков Е.  ·  24 О  (5+19)\n  2. Педан А.  ·  10 О  (3+7)\n  3.
-  Маклюков А.  ·  6 О  (0+6)\nСнайперы\n  1. Савик
- ов Е.  ·  5 Г\n  2. Педан А.  ·  3 Г\n  3. Сёмин В.  ·
-   2 Г\nАссистенты\n  1. Савиков Е.  ·  19 П\n  2. П
- едан А.  ·  7 П\n  3. Маклюков А.  ·  6 П\n······
- ·········\nКОМАНДА\n  Большинство   22.1%   (21
- /95)\n  Меньшинство   74%   (74/100)\n\n───────
- ─────────────
+ ────────────────────\n🔴 🔴 
+ 🟢 🟢 🔴\n🔴 03.12.2026  Металлург Мг — СКА  3:2\n
+ 🔴 05.12.2026  Автомобилист — СКА  4:3\n🟢 15.12.2026
+   Сибирь — СКА  2:3\n🟢 17.12.2026  Авангард — СК
+ А  3:4 (ОТ)\n🔴 20.12.2026  Северсталь — СКА  6:5 (О
+ Т)\n\n────────────────────\nВС
+ Е МАТЧИ · 2026/2027\n───────────────
+ ─────\n🔴 22.10.2026  СКА — Сибирь  6:3\n🔴 15.12
+ .2026  Сибирь — СКА  2:3\n\n───────────
+ ─────────\nСТАТИСТИКА · СИБИРЬ · ре
+ гулярка\n───────────────────
+ ─\nНАПАДАЮЩИЕ\nБомбардиры\n  1. Никулин С.  
+ ·  22 О  (9+13)\n  2. Яремчук А.  ·  13 О  (6+7)\n  3. Нек
+ оленко А.  ·  12 О  (5+7)\nСнайперы\n  1. Никулин 
+ С.  ·  9 Г\n  2. Тютнев П.  ·  7 Г\n  3. Яремчук А.  
+ ·  6 Г\nАссистенты\n  1. Никулин С.  ·  13 П\n  2. 
+ Коршков Е.  ·  8 П\n  3. Косолапов А.  ·  8 П\n··
+ ·············\nЗАЩИТНИКИ\nБомбардиры\n  1.
+  Диц Д.  ·  22 О  (6+16)\n  2. Аланов Е.  ·  7 О  (1+6)\n  
+ 3. Мищенко И.  ·  6 О  (1+5)\nСнайперы\n  1. Диц Д. 
+  ·  6 Г\n  2. Орлов М.  ·  2 Г\n  3. Аланов Е.  ·  1 Г\
+ nАссистенты\n  1. Диц Д.  ·  16 П\n  2. Аланов Е.  
+ ·  6 П\n  3. Мищенко И.  ·  5 П\n··············
+ ·\nКОМАНДА\n  Большинство   16.9%   (15/89)\n  Мень
+ шинство   74.4%   (67/90)\n\n────────────
+ ────────\nСТАТИСТИКА · СКА · регуляр
+ ка\n────────────────────\nНАП
+ АДАЮЩИЕ\nБомбардиры\n  1. Голдобин Н.  ·  29 О
+   (6+23)\n  2. Глотов В.  ·  27 О  (11+16)\n  3. Короткий
+  М.  ·  23 О  (9+14)\nСнайперы\n  1. Глотов В.  ·  11 
+ Г\n  2. Атанасов В.  ·  10 Г\n  3. Аймурзин Д.  ·  1
+ 0 Г\nАссистенты\n  1. Голдобин Н.  ·  23 П\n  2. Г
+ лотов В.  ·  16 П\n  3. Короткий М.  ·  14 П\n····
+ ···········\nЗАЩИТНИКИ\nБомбардиры\n  1. С
+ авиков Е.  ·  24 О  (5+19)\n  2. Педан А.  ·  10 О  (3+7)
+ \n  3. Маклюков А.  ·  6 О  (0+6)\nСнайперы\n  1. Са
+ виков Е.  ·  5 Г\n  2. Педан А.  ·  3 Г\n  3. Сёмин 
+ В.  ·  2 Г\nАссистенты\n  1. Савиков Е.  ·  19 П\n 
+  2. Педан А.  ·  7 П\n  3. Маклюков А.  ·  6 П\n···
+ ············\nКОМАНДА\n  Большинство   22.1%
+    (21/95)\n  Меньшинство   74%   (74/100)\n\n─────
+ ───────────────
 LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001599@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261217T193000
 DTEND;TZID=Asia/Novosibirsk:20261217T220217
 SUMMARY:Сибирь — Амур
@@ -2258,7 +2259,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001671@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261221T193000
 DTEND;TZID=Asia/Novosibirsk:20261222T002500
 SUMMARY:Сибирь — Адмирал
@@ -2323,7 +2324,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001691@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261223T193000
 DTEND;TZID=Asia/Novosibirsk:20261224T002500
 SUMMARY:Сибирь — Адмирал
@@ -2388,7 +2389,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001787@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261228T160000
 DTEND;TZID=Asia/Novosibirsk:20261228T205500
 SUMMARY:Амур — Сибирь
@@ -2452,7 +2453,7 @@ LOCATION:Хабаровск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001823@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20261230T163000
 DTEND;TZID=Asia/Novosibirsk:20261230T212500
 SUMMARY:Адмирал — Сибирь
@@ -2517,7 +2518,7 @@ LOCATION:Владивосток
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001851@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270103T173000
 DTEND;TZID=Asia/Novosibirsk:20270103T222500
 SUMMARY:Сибирь — Амур
@@ -2581,7 +2582,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001887@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270105T173000
 DTEND;TZID=Asia/Novosibirsk:20270105T222500
 SUMMARY:Сибирь — Торпедо
@@ -2643,7 +2644,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001919@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270107T173000
 DTEND;TZID=Asia/Novosibirsk:20270107T222500
 SUMMARY:Сибирь — Драконы
@@ -2705,7 +2706,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001955@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270110T210000
 DTEND;TZID=Asia/Novosibirsk:20270111T015500
 SUMMARY:Ак Барс — Сибирь
@@ -2769,7 +2770,7 @@ LOCATION:Казань
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3001999@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270112T210000
 DTEND;TZID=Asia/Novosibirsk:20270113T015500
 SUMMARY:Барыс — Сибирь
@@ -2833,7 +2834,7 @@ LOCATION:Астана
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002039@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270115T193000
 DTEND;TZID=Asia/Novosibirsk:20270116T002500
 SUMMARY:Сибирь — ХК Сочи
@@ -2895,7 +2896,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002083@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270117T173000
 DTEND;TZID=Asia/Novosibirsk:20270117T222500
 SUMMARY:Сибирь — Трактор
@@ -2959,7 +2960,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002143@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270121T203000
 DTEND;TZID=Asia/Novosibirsk:20270122T012500
 SUMMARY:Авангард — Сибирь
@@ -3023,7 +3024,7 @@ LOCATION:Омск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002191@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270124T173000
 DTEND;TZID=Asia/Novosibirsk:20270124T222500
 SUMMARY:Сибирь — ЦСКА
@@ -3085,7 +3086,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002223@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270126T193000
 DTEND;TZID=Asia/Novosibirsk:20270127T002500
 SUMMARY:Сибирь — Барыс
@@ -3149,7 +3150,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002243@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270128T210000
 DTEND;TZID=Asia/Novosibirsk:20270129T015500
 SUMMARY:Автомобилист — Сибирь
@@ -3214,7 +3215,7 @@ LOCATION:Екатеринбург
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002287@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270130T180000
 DTEND;TZID=Asia/Novosibirsk:20270130T225500
 SUMMARY:Нефтехимик — Сибирь
@@ -3279,7 +3280,7 @@ LOCATION:Нижнекамск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002339@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270202T193000
 DTEND;TZID=Asia/Novosibirsk:20270203T002500
 SUMMARY:Сибирь — Авангард
@@ -3343,7 +3344,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002407@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270209T193000
 DTEND;TZID=Asia/Novosibirsk:20270210T002500
 SUMMARY:Сибирь — Авангард
@@ -3407,7 +3408,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002479@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270213T173000
 DTEND;TZID=Asia/Novosibirsk:20270213T222500
 SUMMARY:Сибирь — Барыс
@@ -3471,7 +3472,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002539@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270218T220000
 DTEND;TZID=Asia/Novosibirsk:20270219T025500
 SUMMARY:Лада — Сибирь
@@ -3533,7 +3534,7 @@ LOCATION:Тольятти
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002587@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270220T210000
 DTEND;TZID=Asia/Novosibirsk:20270221T015500
 SUMMARY:Металлург Мг — Сибирь
@@ -3598,7 +3599,7 @@ LOCATION:Магнитогорск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002623@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270222T210000
 DTEND;TZID=Asia/Novosibirsk:20270223T015500
 SUMMARY:Драконы — Сибирь
@@ -3660,7 +3661,7 @@ LOCATION:Санкт-Петербург
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002671@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270225T193000
 DTEND;TZID=Asia/Novosibirsk:20270226T002500
 SUMMARY:Сибирь — Лада
@@ -3722,7 +3723,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002719@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270228T140000
 DTEND;TZID=Asia/Novosibirsk:20270228T185500
 SUMMARY:Адмирал — Сибирь
@@ -3787,7 +3788,7 @@ LOCATION:Владивосток
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002755@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270302T163000
 DTEND;TZID=Asia/Novosibirsk:20270302T212500
 SUMMARY:Адмирал — Сибирь
@@ -3852,7 +3853,7 @@ LOCATION:Владивосток
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002783@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270304T160000
 DTEND;TZID=Asia/Novosibirsk:20270304T205500
 SUMMARY:Амур — Сибирь
@@ -3916,7 +3917,7 @@ LOCATION:Хабаровск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002815@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270306T140000
 DTEND;TZID=Asia/Novosibirsk:20270306T185500
 SUMMARY:Амур — Сибирь
@@ -3980,7 +3981,7 @@ LOCATION:Хабаровск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002879@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270310T193000
 DTEND;TZID=Asia/Novosibirsk:20270311T002500
 SUMMARY:Сибирь — Салават Юлаев
@@ -4046,7 +4047,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002939@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270313T173000
 DTEND;TZID=Asia/Novosibirsk:20270313T222500
 SUMMARY:Сибирь — Динамо Мн
@@ -4108,7 +4109,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3002963@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270315T193000
 DTEND;TZID=Asia/Novosibirsk:20270316T002500
 SUMMARY:Сибирь — Адмирал
@@ -4173,7 +4174,7 @@ LOCATION:Новосибирск
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3003023@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270318T210000
 DTEND;TZID=Asia/Novosibirsk:20270319T015500
 SUMMARY:Автомобилист — Сибирь
@@ -4238,7 +4239,7 @@ LOCATION:Екатеринбург
 END:VEVENT
 BEGIN:VEVENT
 UID:sibir-3003055@hcsibir-calendar
-DTSTAMP:20261220T140600Z
+DTSTAMP:20261220T200613Z
 DTSTART;TZID=Asia/Novosibirsk:20270320T210000
 DTEND;TZID=Asia/Novosibirsk:20270321T015500
 SUMMARY:Спартак — Сибирь
